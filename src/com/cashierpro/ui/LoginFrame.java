@@ -25,11 +25,11 @@ public class LoginFrame extends JFrame {
         header.setBackground(Theme.BRAND_PRIMARY);
         header.setBorder(new EmptyBorder(22, 26, 20, 26));
 
-        JLabel lblBrand = new JLabel(Theme.APP_NAME);
+        JLabel lblBrand = new JLabel(Theme.APP_NAME, SwingConstants.CENTER);
         lblBrand.setFont(new Font(Theme.FONT_TITLE.getFamily(), Font.BOLD, 20));
         lblBrand.setForeground(Theme.SURFACE);
 
-        JLabel lblSub = new JLabel("Sistem kasir kafe");
+        JLabel lblSub = new JLabel("Sistem kasir kafe",  SwingConstants.CENTER);
         lblSub.setFont(Theme.FONT_REGULAR);
         lblSub.setForeground(Theme.TEXT_ON_DARK);
 

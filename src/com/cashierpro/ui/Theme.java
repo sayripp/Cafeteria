@@ -8,7 +8,7 @@ import javax.swing.table.*;
 
 public class Theme {
     // Nama aplikasi: SATU-SATUNYA sumber. Ganti nama kafe cukup di baris ini.
-    public static final String APP_NAME = "Cafeteria";
+    public static final String APP_NAME = "CafeTeria";
 
     // Palet Warna Kafe (espresso, karamel, krem)
     public static final Color BRAND_PRIMARY = new Color(62, 44, 35);    // #3E2C23 espresso
@@ -57,7 +57,7 @@ public class Theme {
     public static final Font FONT_MONO = new Font("Monospaced", Font.PLAIN, 12);
 
     private static String resolveUiFont() {
-        String[] preferred = {"Segoe UI", "Inter", "SF Pro Text", "SansSerif"};
+        String[] preferred = {"Inter", "Segoe UI", "SF Pro Text", "SansSerif"};
         String[] available = GraphicsEnvironment.getLocalGraphicsEnvironment().getAvailableFontFamilyNames();
         for (String p : preferred) {
             for (String a : available) {
