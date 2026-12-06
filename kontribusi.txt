@@ -1,0 +1,23 @@
+Kontribusi Anggota Kelompok
+
+
+Muflih Teguh Aji Jaya
+- Merancang struktur inti aplikasi dan entry point program (Main.java).
+- Membangun sistem penyimpanan serta pengelolaan data berbasis CSV (StoreData.java, cashierpro_products.csv, cashierpro_transactions.csv).
+- Mengembangkan model pengguna, produk, serta penanganan validasi stok (User.java, AdminUser.java, CashierUser.java, Product.java, StockInsufficientException.java).
+- Membuat antarmuka autentikasi login, kerangka navigasi utama, dan halaman manajemen produk (LoginFrame.java, MainFrame.java, ProductPanel.java).
+
+
+Syarif Ahmad Hidayat
+- Mengembangkan logika keranjang belanja dan mekanisme pembaruan item secara real-time (CartItem.java, CartModel.java, CartListener.java).
+- Membangun halaman utama Point of Sale / kasir (PosPanel.java).
+- Membuat komponen katalog tampilan menu (MenuGridPanel.java, MenuCard.java).
+- Mengembangkan komponen interaksi baris keranjang dan pengatur jumlah pesanan (CartRow.java, QtyStepper.java).
+
+
+Brilian Nabiel Arafah
+- Mengembangkan model transaksi dan fitur ekspor data (Transaction.java, Exportable.java).
+- Membangun dialog proses pembayaran dan tampilan cetak/pratinjau struk (PaymentDialog.java, ReceiptDialog.java).
+- Membuat halaman riwayat transaksi (HistoryPanel.java).
+- Merancang sistem tema visual dan komponen input kustom yang digunakan di seluruh aplikasi (Theme.java, PlaceholderTextField.java).
+- Menyusun dokumentasi proyek serta membantu integrasi dan packaging aplikasi (README.md, CashierPro.jar).

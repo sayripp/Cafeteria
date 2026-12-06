@@ -1,0 +1,19 @@
+# Hasil compile Java
+bin/
+*.class
+
+# File JAR hasil build (hapus baris ini jika memang ingin ikut push CashierPro.jar)
+*.jar
+
+# Data & output runtime (otomatis dibuat ulang saat aplikasi dijalankan)
+cashierpro_products.csv
+cashierpro_transactions.csv
+riwayat_transaksi.csv
+INV-*.txt
+
+# File IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
